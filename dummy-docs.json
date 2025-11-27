@@ -1,0 +1,17 @@
+[
+  {
+    "id": "doc1",
+    "title": "What is a Benefit?",
+    "body": "A Benefit, also known as a 'Perk', is a special offer or discount available to our members. These are provided by our brand partners.\n\nBenefits can be 'Online', meaning they use a discount code on a website, or 'In-Store', meaning you show a digital code in a physical shop."
+  },
+  {
+    "id": "doc2",
+    "title": "How to get a Benefit Code",
+    "body": "To get a code, navigate to the Partner Page you are interested in. Click the 'Get Code' button. \n\nIf it is an online code, a modal will appear with the discount code. You can click to copy the code and then go to the partner's site to use it.\n\nIf it is an in-store code, the modal will show a code that you can present to the cashier at the point of sale."
+  },
+  {
+    "id": "doc3",
+    "title": "Tracking Events: Content Impression",
+    "body": "The 'Content Impression' event is fired when a user views a piece of content, such as a tile or a banner.\n\nThis event is critical for measuring content engagement and visibility. It should be implemented at the page level to avoid redundant calls and passed down to components via an `onView` event. We assume all `onView` callbacks use the Intersection Observer API."
+  }
+]
